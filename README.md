@@ -13,7 +13,7 @@
 │   Status: ESTUDANDO / PROGRAMANDO        │
 │                                          │
 │   Power left: ████████░░  80%            │
-│   Usage:      ▮▮▮                        │
+│  Usage:      ▮▮▮                       │
 └──────────────────────────────────────────┘
 ```
 
